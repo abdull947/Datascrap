@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/products/portals",
+  "canonical": "https://netsoltech.com/products/portals",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:42.839400+00:00",
+  "title": "Origination Portals | For Brokers, Lenders & Dealers",
+  "meta_description": "Origination Portals streamline quoting, proposals, and deal flow—connecting lenders, brokers, and dealers on one platform to accelerate lending and improve deal completion.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Origination Portals | For Brokers, Lenders & Dealers",
+    "og:description": "Origination Portals streamline quoting, proposals, and deal flow—connecting lenders, brokers, and dealers on one platform to accelerate lending and improve deal completion.",
+    "og:url": "https://netsoltech.com/products/portals",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Origination Portals | For Brokers, Lenders & Dealers",
+    "twitter:description": "Origination Portals streamline quoting, proposals, and deal flow—connecting lenders, brokers, and dealers on one platform to accelerate lending and improve deal completion.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Bespoke portalsto reinforce brand identity"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "Provide customers with a unified and self-contained purchasing experience."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/transcend/portals.webp",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 18,
+  "image_count": 2,
+  "link_count": 5
+}

@@ -1,0 +1,195 @@
+{
+  "url": "https://netsoltech.com/services/cloud-services",
+  "canonical": "https://netsoltech.com/services/cloud-services",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:54.312017+00:00",
+  "title": "Cloud Services | Managed Infrastructure, DevOps & SaaS",
+  "meta_description": "Platform-agnostic cloud services for migration, managed infrastructure, SaaS development, DevOps and MLOps; for scalable, secure enterprise operations.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Cloud Services | Managed Infrastructure, DevOps & SaaS",
+    "og:description": "Platform-agnostic cloud services for migration, managed infrastructure, SaaS development, DevOps and MLOps; for scalable, secure enterprise operations.",
+    "og:url": "https://netsoltech.com/services/cloud-services",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Cloud Services | Managed Infrastructure, DevOps & SaaS",
+    "twitter:description": "Platform-agnostic cloud services for migration, managed infrastructure, SaaS development, DevOps and MLOps; for scalable, secure enterprise operations.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Scale your business withagile cloud solutions",
+      "NETSOL + Amazon Web ServicesWhere innovation meets impact!"
+    ],
+    "h2": [],
+    "h3": [
+      "Market expansion",
+      "Cloud challenge",
+      "Cost management",
+      "Cloud investment",
+      "Managed services",
+      "Cloud infrastructure services",
+      "Development & integrations",
+      "SaaS development",
+      "DevOps",
+      "MLOps & model management"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "Reduce your costs and increase efficiency with multi-cloud networking and security.",
+    "The global cloud computing market grew from $24.63 billion in 2010 to $156.4 billion in 2020.",
+    "42% of CTOs and CIOs consider cloud waste the top challenge during and after migration.",
+    "Over 58% of businesses struggle to manage their cloud costs for their increasing workload.",
+    "Leading IT businesses and enterprises invest $8 out of every $10 in cloud services.",
+    "Managing a cloud environment is complex, but with managed services, enterprises can outsource management and maintenance, running cloud services smoothly, securely and cost-effectively. Streamline cloud operations, enhance security and scale cloud solutions with us",
+    "You need a prominent foundation with a secure cloud infrastructure and essential resources to run your applications seamlessly. We empower your cloud infrastructure by safely deploying and migrating your cloud and optimizing resource provisioning.",
+    "Navigating the complexities of building and integrating cloud-native applications can be challenging. With NETSOL, leverage the power of AI for secure cloud-native development, API integration, containerization, DevOps expertise and microservices architecture.",
+    "Deploying agile, scalable, cost-effective SaaS applications requires expertise and inventive solutions. NETSOL is ready to empower your SaaS journey with cloud-native architecture backed by a security-first approach, API design and integration services.",
+    "DevOps is crucial for optimizing the development and delivery of cloud applications. NETSOL is here to resolve the complex process of DevOps by bridging the gap with CI/CD pipeline automation, IaC, cloud-based monitoring and logging, and security integration.",
+    "The journey from creating a model to deploying it in production can be challenging. NETSOL, with expertise in MLOps, helps you navigate this critical stage by streamlining the experimentation, model versioning and governance, and model monitoring.",
+    "Discover how our certified expertise can drive your success with cutting-edge cloud solutions. Experience excellence in innovation and scalability with NETSOL's AWS-powered services."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/consultancy_banner_img.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/Market_expansion.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/Cloud_challenge.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/Cost_management.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/Cloud_investment.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/Managed_services.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/Cloud_infrastructure_services.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/Development_integrations.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/SaaS_development.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/DevOps.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/icons/Cloud_security_Management.png",
+      "alt": "Not available",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/insights_bg.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/aws.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 307,
+  "image_count": 14,
+  "link_count": 5
+}

@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/marketplace",
+  "canonical": "https://netsoltech.com/marketplace",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:03.577233+00:00",
+  "title": "Transcend Marketplace | API-First Finance & Leasing Components",
+  "meta_description": "Transcend Marketplace is an API-first, microservices-based ecosystem offering AI-enabled, plug-and-play solutions that extend originations, servicing, and partner ecosystems.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Transcend Marketplace | API-First Finance & Leasing Components",
+    "og:description": "Transcend Marketplace is an API-first, microservices-based ecosystem offering AI-enabled, plug-and-play solutions that extend originations, servicing, and partner ecosystems.",
+    "og:url": "https://netsoltech.com/marketplace",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Transcend Marketplace | API-First Finance & Leasing Components",
+    "twitter:description": "Transcend Marketplace is an API-first, microservices-based ecosystem offering AI-enabled, plug-and-play solutions that extend originations, servicing, and partner ecosystems.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Connect, configure & innovate"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "From originations to servicing, experience the most intuitive finance and leasing products in asset finance."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/marketplacebanner.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 24,
+  "image_count": 2,
+  "link_count": 5
+}

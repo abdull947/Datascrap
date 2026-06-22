@@ -1,0 +1,24 @@
+NetSol Tech Website Scrape Report
+========================================
+Generated at: 2026-06-17T07:38:04.102169+00:00
+Base URL: https://netsoltech.com
+
+Total pages scraped: 174
+Total errors/skips: 0
+Total unique URLs discovered: 174
+Total images found: 1395
+
+Pages per crawl level:
+  Level 0: 42 page(s)
+  Level 1: 27 page(s)
+  Level 2: 20 page(s)
+  Level 3: 27 page(s)
+  Level 4: 21 page(s)
+  Level 5: 11 page(s)
+  Level 6: 7 page(s)
+  Level 7: 7 page(s)
+  Level 8: 6 page(s)
+  Level 9: 4 page(s)
+  Level 10: 2 page(s)
+
+Output files generated in: C:\Users\hp\Desktop\Datascrap\netsol_scraped_data

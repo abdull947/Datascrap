@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/about-us/management-team",
+  "canonical": "https://netsoltech.com/about-us/management-team",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:44.310318+00:00",
+  "title": "Leadership Team | NETSOL Technologies",
+  "meta_description": "Meet the visionary leaders driving innovation at NETSOL. 40+ years of combined expertise in asset finance technology & digital transformation.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Leadership Team | NETSOL Technologies",
+    "og:description": "Meet the visionary leaders driving innovation at NETSOL. 40+ years of combined expertise in asset finance technology & digital transformation.",
+    "og:url": "https://netsoltech.com/about-us/management-team",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Leadership Team | NETSOL Technologies",
+    "twitter:description": "Meet the visionary leaders driving innovation at NETSOL. 40+ years of combined expertise in asset finance technology & digital transformation.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Management Team"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "Blending decades of global experience across technology, finance, and operations to fuel growth and innovation."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/consultancy_banner_img.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 24,
+  "image_count": 2,
+  "link_count": 5
+}

@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/products/transcend",
+  "canonical": "https://netsoltech.com/products/transcend",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:27.067935+00:00",
+  "title": "Transcend | AI-Enabled Asset Finance Platform for Captives & Lenders",
+  "meta_description": "The Transcend Platform is NETSOLs AI-enabled, asset finance platform that unifies finance, digital retail, and mobility through a composable, scalable architecture.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Transcend | AI-Enabled Asset Finance Platform for Captives & Lenders",
+    "og:description": "The Transcend Platform is NETSOLs AI-enabled, asset finance platform that unifies finance, digital retail, and mobility through a composable, scalable architecture.",
+    "og:url": "https://netsoltech.com/products/transcend",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Transcend | AI-Enabled Asset Finance Platform for Captives & Lenders",
+    "twitter:description": "The Transcend Platform is NETSOLs AI-enabled, asset finance platform that unifies finance, digital retail, and mobility through a composable, scalable architecture.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Transcend thelimits of technology"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "From AI-enabled finance solutions to seamless digital retail."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/banners/transcend/transcend_platform.webp",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 17,
+  "image_count": 2,
+  "link_count": 5
+}

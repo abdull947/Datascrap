@@ -1,0 +1,106 @@
+{
+  "url": "https://netsoltech.com/about-us/why-netsol",
+  "canonical": "https://netsoltech.com/about-us/why-netsol",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:30:58.282852+00:00",
+  "title": "Why NETSOL | 45+ Years in Asset Finance & Leasing Software",
+  "meta_description": "NETSOL Technologies powers $500B+ in global assets with AI-driven finance and leasing software. CMMI Level 5 certified. Trusted by BMW, Toyota and Fortune 500s.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Why NETSOL | 45+ Years in Asset Finance & Leasing Software",
+    "og:description": "NETSOL Technologies powers $500B+ in global assets with AI-driven finance and leasing software. CMMI Level 5 certified. Trusted by BMW, Toyota and Fortune 500s.",
+    "og:url": "https://netsoltech.com/about-us/why-netsol",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Why NETSOL | 45+ Years in Asset Finance & Leasing Software",
+    "twitter:description": "NETSOL Technologies powers $500B+ in global assets with AI-driven finance and leasing software. CMMI Level 5 certified. Trusted by BMW, Toyota and Fortune 500s.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "ExploreNETSOLTechnologies"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "With strategically located centers worldwide, we futureproof operations for financial institutions globally."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/insights_bg.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/aboutusBanner.webp",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 21,
+  "image_count": 3,
+  "link_count": 5
+}

@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/products/mobility-solutions",
+  "canonical": "https://netsoltech.com/products/mobility-solutions",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:30:49.738288+00:00",
+  "title": "Mobility Solutions | Microleasing & Fractional Ownership",
+  "meta_description": "Mobility solutions for vehicle subscriptions, microleasing and fractional ownership. Scalable software for OEMs, fleets and lenders in the new mobility economy.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Mobility Solutions | Microleasing & Fractional Ownership",
+    "og:description": "Mobility solutions for vehicle subscriptions, microleasing and fractional ownership. Scalable software for OEMs, fleets and lenders in the new mobility economy.",
+    "og:url": "https://netsoltech.com/products/mobility-solutions",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Mobility Solutions | Microleasing & Fractional Ownership",
+    "twitter:description": "Mobility solutions for vehicle subscriptions, microleasing and fractional ownership. Scalable software for OEMs, fleets and lenders in the new mobility economy.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "A user-centricretail experience"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "An omni-channel purchasing journey that Transcends the limitations of the traditional customer experience."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/transcend/mobility_solutions.webp",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 22,
+  "image_count": 2,
+  "link_count": 5
+}

@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/services/policy-strategy-consulting",
+  "canonical": "https://netsoltech.com/services/policy-strategy-consulting",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:30:54.752235+00:00",
+  "title": "Digital Policy & Strategy Consulting | AI-Focused Solutions",
+  "meta_description": "Digital policy and strategy consulting for cloud migration, cybersecurity, data strategy and digital transformation. AI-enabled insights for future-proofing.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Digital Policy & Strategy Consulting | AI-Focused Solutions",
+    "og:description": "Digital policy and strategy consulting for cloud migration, cybersecurity, data strategy and digital transformation. AI-enabled insights for future-proofing.",
+    "og:url": "https://netsoltech.com/services/policy-strategy-consulting",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Digital Policy & Strategy Consulting | AI-Focused Solutions",
+    "twitter:description": "Digital policy and strategy consulting for cloud migration, cybersecurity, data strategy and digital transformation. AI-enabled insights for future-proofing.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Harness unparalleled digital policy & strategy"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "Empower your business with a winning policy and data strategy."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/consultancy_banner_img.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 19,
+  "image_count": 2,
+  "link_count": 5
+}

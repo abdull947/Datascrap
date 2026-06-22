@@ -1,0 +1,131 @@
+{
+  "url": "https://netsoltech.com/insights/testimonials",
+  "canonical": "https://netsoltech.com/insights/testimonials",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:07.097184+00:00",
+  "title": null,
+  "meta_description": null,
+  "meta_keywords": null,
+  "og_tags": {},
+  "twitter_tags": {},
+  "headings": {
+    "h1": [
+      "Testimonials"
+    ],
+    "h2": [
+      "Latest testimonials"
+    ],
+    "h3": [
+      "Search by keywords",
+      "Search by type",
+      "Search by Tags"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "Explore expert insights and resources on the asset finance industry and the latest in technology in our comprehensive content hub"
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "No title availableRead now",
+      "href": "https://netsoltech.com/insights/testimonials"
+    },
+    {
+      "text": "All",
+      "href": "https://netsoltech.com/insights/testimonials"
+    },
+    {
+      "text": "Case Studies",
+      "href": "https://netsoltech.com/insights/testimonials"
+    },
+    {
+      "text": "Whitepapers",
+      "href": "https://netsoltech.com/insights/testimonials"
+    },
+    {
+      "text": "Podcasts",
+      "href": "https://netsoltech.com/insights/testimonials"
+    },
+    {
+      "text": "Testimonials",
+      "href": "https://netsoltech.com/insights/testimonials"
+    },
+    {
+      "text": "Blogs",
+      "href": "https://netsoltech.com/insights/testimonials"
+    },
+    {
+      "text": "Events",
+      "href": "https://netsoltech.com/insights/testimonials"
+    },
+    {
+      "text": "Webinars",
+      "href": "https://netsoltech.com/insights/testimonials"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/banners/insight_top.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 29,
+  "image_count": 2,
+  "link_count": 14
+}

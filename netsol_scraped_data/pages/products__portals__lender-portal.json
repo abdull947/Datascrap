@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/products/portals/lender-portal",
+  "canonical": "https://netsoltech.com/products/portals/lender-portal",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:41.053893+00:00",
+  "title": "Lender Portal | Digital Lending Platform for Asset Finance",
+  "meta_description": "Lender portal software for faster approvals, automated documentation and seamless broker management. AI-enabled workflows built for asset finance lenders.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Lender Portal | Digital Lending Platform for Asset Finance",
+    "og:description": "Lender portal software for faster approvals, automated documentation and seamless broker management. AI-enabled workflows built for asset finance lenders.",
+    "og:url": "https://netsoltech.com/products/portals/lender-portal",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Lender Portal | Digital Lending Platform for Asset Finance",
+    "twitter:description": "Lender portal software for faster approvals, automated documentation and seamless broker management. AI-enabled workflows built for asset finance lenders.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Transforming the lending process withexpertly tailored portals"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "Improve scalability, risk-management, and profitability with our lender-specific portals."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/lender_portal.webp",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 18,
+  "image_count": 2,
+  "link_count": 5
+}

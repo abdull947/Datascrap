@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/services/ai-ml-services-and-solutions",
+  "canonical": "https://netsoltech.com/services/ai-ml-services-and-solutions",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:15.905134+00:00",
+  "title": "AI & ML Services | Data Analytics & Predictive Intelligence",
+  "meta_description": "AI & ML services for data analytics, predictive modeling, NLP and business intelligence. Transform raw data into actionable insights, faster decisions with AI.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "AI & ML Services | Data Analytics & Predictive Intelligence",
+    "og:description": "AI & ML services for data analytics, predictive modeling, NLP and business intelligence. Transform raw data into actionable insights, faster decisions with AI.",
+    "og:url": "https://netsoltech.com/services/ai-ml-services-and-solutions",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "AI & ML Services | Data Analytics & Predictive Intelligence",
+    "twitter:description": "AI & ML services for data analytics, predictive modeling, NLP and business intelligence. Transform raw data into actionable insights, faster decisions with AI.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Unlock the power of your data withAI & ML services"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "Transforming your data into valuable insights leveraging AI for data analytics."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/consultancy_banner_img.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 20,
+  "image_count": 2,
+  "link_count": 5
+}

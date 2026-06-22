@@ -1,0 +1,157 @@
+{
+  "url": "https://netsoltech.com/insights/podcasts/fighting-fraud-in-wholesale-finance",
+  "canonical": "https://netsoltech.com/insights/podcasts/fighting-fraud-in-wholesale-finance",
+  "crawl_level": 2,
+  "scraped_at": "2026-06-17T07:33:24.019379+00:00",
+  "title": "Fighting fraud in wholesale finance | NETSOL podcast",
+  "meta_description": "Listen to NETSOL's podcast on fighting fraud in wholesale finance, covering dealer fraud typologies, real-time detection strategies, AI document processing, and how technology protects lenders and dealers alike.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:type": "podcasts",
+    "og:title": "Fighting fraud in wholesale finance | NETSOL podcast",
+    "og:description": "Listen to NETSOL's podcast on fighting fraud in wholesale finance, covering dealer fraud typologies, real-time detection strategies, AI document processing, and how technology protects lenders and dealers alike.",
+    "og:image": "https://cms.netsoltech.com/api/NetsolTechCMS/uploads/Podcasts/FyLqGFykGrg.jpg",
+    "og:url": "https://netsoltech.com/insights/podcasts/fighting-fraud-in-wholesale-finance"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Fighting fraud in wholesale finance | NETSOL podcast",
+    "twitter:description": "Listen to NETSOL's podcast on fighting fraud in wholesale finance, covering dealer fraud typologies, real-time detection strategies, AI document processing, and how technology protects lenders and dealers alike.",
+    "twitter:image": "https://cms.netsoltech.com/api/NetsolTechCMS/uploads/Podcasts/FyLqGFykGrg.jpg"
+  },
+  "headings": {
+    "h1": [
+      "Fighting fraud in wholesale finance | NETSOL podcast"
+    ],
+    "h2": [
+      "About this episode",
+      "What you'll learn",
+      "Key themes from the discussion",
+      "Going deeper: Related reading",
+      "Relatedpodcasts"
+    ],
+    "h3": [
+      "Data Migration in Asset Finance: Strategies, Pitfalls & Real-World Insights",
+      "Navigating change management in long-term projects – Lessons from the field (episode 3)",
+      "Strategy with Jason podcast featuring NETSOL's Adam Bruttell (Digital auto retail)"
+    ],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "Wholesale stock financing is the lifeblood of the auto and equipment retail industry, but it also carries one of its most persistent risks: dealer fraud. In this episode of the NETSOL Podcast, industry experts explore the fraud typologies most commonly exploited inwholesale finance softwareoperations, the gaps in current industry protections, and how lenders can deploy technology to move from retrospective auditing to real-time fraud detection. The discussion covers the full spectrum, from the pressures that make dealers vulnerable to opportunistic fraud through to the competitive tensions between robust controls and a frictionless dealer experience.",
+    "Wholesale finance fraud is largely opportunistic. A dealer under cash-flow pressure sells a financed vehicle without remitting payment to the lender, intending to fix it tomorrow. Too often, tomorrow never comes. Without robust detection systems in place, fraud can run undetected for months and compound into significant losses. Across industries, fraud schemes typically last twelve months before discovery, and in wholesale finance where individual assets are high value, the damage escalates quickly.",
+    "This episode examines how lenders using NETSOL'sTranscend lending platformare building the real-time monitoring, DMS integration, and AI-powered document verification capabilities needed to detect fraud early and deter it before it takes root.",
+    "This episode is built for wholesale finance lenders, floor plan managers, risk and compliance leads, and technology teams responsible for fraud prevention across dealer networks. It covers:",
+    "The key wholesale finance fraud typologies, including Selling Out of Trust (SOT), invoice duplication, and phantom vehicles and how each exploits gaps in lender controls",
+    "Why retrospective auditing is no longer sufficient and what real-time monitoring actually requires in a wholesale lending environment",
+    "How tight DMS-to-finance integration exposes anomalies, unusual sales spikes, repeat payment delays, that manual processes miss entirely",
+    "The role of AI-powered Intelligent Document Processing (IDP) in automatically extracting, classifying, and verifying invoices, titles, and VIN records to flag discrepancies before funds are disbursed",
+    "How to balance robust fraud controls with the seamless dealer experience that competitive wholesale lending demands",
+    "Three principles shaped the conversation:",
+    "Move from detection to deterrence.The most effective fraud prevention is not catching fraud after it has happened, it is building systems visible enough to discourage it in the first place. Dealers who know that stock presence is verified in real time, that invoice anomalies are flagged automatically, and that payment patterns are continuously scored are less likely to exploit the gaps that opportunistic fraud relies on.",
+    "Integration is the foundation.Fraud thrives in disconnected systems. When dealer management systems, finance platforms, and document processing tools operate in silos, lenders are structurally blind to the patterns that indicate fraud building over time. End-to-end platform integration is not just an operational efficiency, it is a fundamental fraud prevention mechanism. For a full written analysis of the fraud typologies, detection strategies, and technology framework covered in this episode, the companion piece onfraud prevention in wholesale financecovers each element in detail.",
+    "Human judgement and automation must work together.Algorithms flag anomalies. Experienced wholesale professionals make the judgement call. Neither works without the other and the lenders achieving the best results are those building escalation workflows that keep human expertise in the loop wherever it matters most.",
+    "For lenders evaluating how wholesale finance technology should be structured to support both operational efficiency and fraud resilience, the whitepaperstock funding insightscovers the commercial and operational principles underpinning sound wholesale stock funding strategy. For a grounding in how wholesale stock financing works, including the funding structures, key players, and inherent fraud risks, Leasing Life published awholesale financing explainedprimer written by NETSOL's own Head of Wholesale Sales."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "wholesale finance software",
+      "href": "https://netsoltech.com/products/wholesale-finance"
+    },
+    {
+      "text": "Transcend lending platform",
+      "href": "https://netsoltech.com/products/transcend"
+    },
+    {
+      "text": "fraud prevention in wholesale finance",
+      "href": "https://netsoltech.com/blog/fighting-fraud-in-wholesale-finance"
+    },
+    {
+      "text": "stock funding insights",
+      "href": "https://netsoltech.com/insights/whitepapers/stock-funding-insights"
+    },
+    {
+      "text": "wholesale financing explained",
+      "href": "https://www.leasinglife.com/features/explainer-what-is-wholesale-financing/"
+    },
+    {
+      "text": "Watch now",
+      "href": "https://netsoltech.com/insights/podcasts/data-migration-in-asset-finance-podcast"
+    },
+    {
+      "text": "Watch now",
+      "href": "https://netsoltech.com/insights/podcasts/navigating-change-management-in-long-term-projects-podcast"
+    },
+    {
+      "text": "Watch now",
+      "href": "https://netsoltech.com/insights/podcasts/strategy-with-jason-podcast-featuring-netsols"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Podcasts/1777896517_69f88c4592369.png",
+      "alt": "Data Migration in Asset Finance: Strategies, Pitfalls & Real-World Insights",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Podcasts/bciqeqBKvnA.png",
+      "alt": "Navigating change management in long-term projects – Lessons from the field (episode 3)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Podcasts/3LLg4j69kAQ.jpg",
+      "alt": "Strategy with Jason podcast featuring NETSOL's Adam Bruttell (Digital auto retail)",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 597,
+  "image_count": 3,
+  "link_count": 12
+}

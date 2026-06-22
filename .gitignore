@@ -1,0 +1,17 @@
+# Secrets — never commit these
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Generated data / vector store (can be large; regenerate locally instead)
+chroma_db/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log

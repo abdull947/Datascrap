@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/services/information-security",
+  "canonical": "https://netsoltech.com/services/information-security",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:47.649375+00:00",
+  "title": "Information Security Services | SIEM, SOAR & Managed SOC",
+  "meta_description": "AI-assisted cybersecurity services including risk assessment, enterprise security audits, SIEM & SOAR implementation, managed SOC and cloud security solutions.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Information Security Services | SIEM, SOAR & Managed SOC",
+    "og:description": "AI-assisted cybersecurity services including risk assessment, enterprise security audits, SIEM & SOAR implementation, managed SOC and cloud security solutions.",
+    "og:url": "https://netsoltech.com/services/information-security",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Information Security Services | SIEM, SOAR & Managed SOC",
+    "twitter:description": "AI-assisted cybersecurity services including risk assessment, enterprise security audits, SIEM & SOAR implementation, managed SOC and cloud security solutions.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Advanced information security services"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "Securing your digital world with AI-enabled threat-ready technology."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/consultancy_banner_img.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 17,
+  "image_count": 2,
+  "link_count": 5
+}

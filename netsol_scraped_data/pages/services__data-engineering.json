@@ -1,0 +1,100 @@
+{
+  "url": "https://netsoltech.com/services/data-engineering",
+  "canonical": "https://netsoltech.com/services/data-engineering",
+  "crawl_level": 0,
+  "scraped_at": "2026-06-17T07:31:02.141952+00:00",
+  "title": "Data Engineering Services | Pipelines, ETL & Data Warehousing",
+  "meta_description": "Data engineering services for data migration, ETL/ELT pipelines, data lakes, warehousing and analytics. Data-centric solutions to turn raw data into insights.",
+  "meta_keywords": null,
+  "og_tags": {
+    "og:title": "Data Engineering Services | Pipelines, ETL & Data Warehousing",
+    "og:description": "Data engineering services for data migration, ETL/ELT pipelines, data lakes, warehousing and analytics. Data-centric solutions to turn raw data into insights.",
+    "og:url": "https://netsoltech.com/services/data-engineering",
+    "og:image": "/logo.png",
+    "og:type": "website"
+  },
+  "twitter_tags": {
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Data Engineering Services | Pipelines, ETL & Data Warehousing",
+    "twitter:description": "Data engineering services for data migration, ETL/ELT pipelines, data lakes, warehousing and analytics. Data-centric solutions to turn raw data into insights.",
+    "twitter:image": "/logo.png"
+  },
+  "headings": {
+    "h1": [
+      "Robustdata engineering services & solutions"
+    ],
+    "h2": [],
+    "h3": [],
+    "h4": [],
+    "h5": [],
+    "h6": []
+  },
+  "nav_links": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us#contactUsForm"
+    }
+  ],
+  "body_text": [
+    "Platform",
+    "Marketplace",
+    "Consultancy",
+    "Solutions",
+    "Insights",
+    "About Us",
+    "Contact Us",
+    "With AWS services for data engineering, build scalable data pipelines for your business growth."
+  ],
+  "anchors": [
+    {
+      "text": "",
+      "href": "https://netsoltech.com/"
+    },
+    {
+      "text": "Marketplace",
+      "href": "https://netsoltech.com/marketplace"
+    },
+    {
+      "text": "Insights",
+      "href": "https://netsoltech.com/insights"
+    },
+    {
+      "text": "Contact Us",
+      "href": "https://netsoltech.com/contact-us"
+    },
+    {
+      "text": "",
+      "href": "https://netsoltech.com/contact-us"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://netsoltech.com/_ipx/q_60/images/flags/flag_usa.svg",
+      "alt": "English (US)",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://netsoltech.com/images/banners/consultancy_banner_img.png",
+      "alt": "",
+      "width": "",
+      "height": ""
+    }
+  ],
+  "json_ld": [],
+  "word_count": 23,
+  "image_count": 2,
+  "link_count": 5
+}
