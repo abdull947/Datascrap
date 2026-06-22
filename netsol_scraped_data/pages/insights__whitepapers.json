@@ -2,7 +2,7 @@
   "url": "https://netsoltech.com/insights/whitepapers",
   "canonical": "https://netsoltech.com/insights/whitepapers",
   "crawl_level": 0,
-  "scraped_at": "2026-06-17T07:31:23.719549+00:00",
+  "scraped_at": "2026-06-19T09:31:49.385623+00:00",
   "title": "Whitepapers: In-Depth Research & Reports from NETSOL",
   "meta_description": "Explore NETSOL's latest whitepapers and research reports on asset finance, auto finance, and leasing. Download expert guides and in-depth industry analysis — all in one place.",
   "meta_keywords": null,
@@ -30,6 +30,7 @@
       "Search by keywords",
       "Search by type",
       "Search by Tags",
+      "Fuel to electric: The new finance model APAC lenders need for EV growth",
       "The Next Era of Equipment Finance: Speed, AI & Lifecycle Control",
       "Fraud Detection & Credit Decisioning in Digital Originations",
       "From leads to deals: What dealers really want in 2026",
@@ -38,10 +39,9 @@
       "Rethinking legacy wholesale finance without disruption",
       "Beyond the buzz: What AI really means for auto finance",
       "Building the auto captive stack for an AI-first, API-connected, composable, and platformized era P2",
-      "The future of compliance: How AI and automation are shaping U.S. lending",
+      "Fuel to electric: The new finance model APAC lenders need for EV growth",
       "The Next Era of Equipment Finance: Speed, AI & Lifecycle Control",
-      "Fraud Detection & Credit Decisioning in Digital Originations",
-      "From leads to deals: What dealers really want in 2026"
+      "Fraud Detection & Credit Decisioning in Digital Originations"
     ],
     "h4": [],
     "h5": [],
@@ -130,6 +130,10 @@
     },
     {
       "text": "Download",
+      "href": "https://netsoltech.com/insights/whitepapers/fuel-to-electric-the-new-finance-model-apac-lenders-need-for-ev-growth"
+    },
+    {
+      "text": "Download",
       "href": "https://netsoltech.com/insights/whitepapers/the-next-era-of-equipment-finance-speed-ai-lifecycle-control"
     },
     {
@@ -159,10 +163,6 @@
     {
       "text": "Download",
       "href": "https://netsoltech.com/insights/whitepapers/building-the-auto-captive-stack-for-an-ai-first-api-connected-composable-and-platformized-era-p2"
-    },
-    {
-      "text": "Download",
-      "href": "https://netsoltech.com/insights/whitepapers/the-future-of-compliance-how-ai-and-automation-are-shaping-us-lending"
     }
   ],
   "images": [
@@ -173,8 +173,14 @@
       "height": ""
     },
     {
-      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Downloads/Equipment Finance Thumbnail-6a0c4bac1ec8b.jpeg",
+      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Downloads/fuel to electric ebook-6a32519789f66.png",
       "alt": "",
+      "width": "",
+      "height": ""
+    },
+    {
+      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Downloads/fuel to electric ebook-6a32519789f66.png",
+      "alt": "Fuel to electric: The new finance model APAC lenders need for EV growth",
       "width": "",
       "height": ""
     },
@@ -227,8 +233,8 @@
       "height": ""
     },
     {
-      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Downloads/the future of compliance part 1 banner.png",
-      "alt": "The future of compliance: How AI and automation are shaping U.S. lending",
+      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Downloads/fuel to electric ebook-6a32519789f66.png",
+      "alt": "Fuel to electric: The new finance model APAC lenders need for EV growth",
       "width": "",
       "height": ""
     },
@@ -241,12 +247,6 @@
     {
       "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Downloads/ebook fraud Thumbnail-6a0c4cbfa5f75.jpeg",
       "alt": "Fraud Detection & Credit Decisioning in Digital Originations",
-      "width": "",
-      "height": ""
-    },
-    {
-      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Downloads/Screenshot_1-69e5cdb56c897.png",
-      "alt": "From leads to deals: What dealers really want in 2026",
       "width": "",
       "height": ""
     }

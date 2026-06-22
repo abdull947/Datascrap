@@ -2,7 +2,7 @@
   "url": "https://netsoltech.com/solutions/asset-finance",
   "canonical": "https://netsoltech.com/solutions/asset-finance",
   "crawl_level": 0,
-  "scraped_at": "2026-06-17T07:31:57.409467+00:00",
+  "scraped_at": "2026-06-19T09:31:38.534930+00:00",
   "title": "Asset Finance Software | Unified, AI-enabled platform for Lenders",
   "meta_description": "NETSOL's asset finance software enables lenders to manage diverse portfolios across auto, equipment, fleet, and receivables finance within a unified, AI-enabled platform.",
   "meta_keywords": null,
@@ -40,6 +40,7 @@
       "End-to-end automation",
       "Powerful engines",
       "Unsurpassed success rate",
+      "Fuel to electric: The new finance model APAC lenders need for EV growth",
       "From paper to signed: How Transcend Retail's eContracting closes deals faster",
       "Broker-Lender Alignment: The Future of Asset Finance Success",
       "From manual friction to intelligent workflows: The next step for equipment finance",
@@ -48,7 +49,7 @@
       "Cyber resilience in APAC: Why 2026 demands more than traditional defence",
       "From AI ambition to intelligent automation: What brokers need next",
       "Data migration in asset finance: Why success depends on early planning, governance, and the right delivery model",
-      "Data Migration in Asset Finance: Strategies, Pitfalls & Real-World Insights",
+      "Fuel to electric: The new finance model APAC lenders need for EV growth",
       "From paper to signed: How Transcend Retail's eContracting closes deals faster",
       "Broker-Lender Alignment: The Future of Asset Finance Success",
       "From manual friction to intelligent workflows: The next step for equipment finance",
@@ -56,8 +57,7 @@
       "Fraud Detection & Credit Decisioning in Digital Originations",
       "Cyber resilience in APAC: Why 2026 demands more than traditional defence",
       "From AI ambition to intelligent automation: What brokers need next",
-      "Data migration in asset finance: Why success depends on early planning, governance, and the right delivery model",
-      "Data Migration in Asset Finance: Strategies, Pitfalls & Real-World Insights"
+      "Data migration in asset finance: Why success depends on early planning, governance, and the right delivery model"
     ],
     "h4": [],
     "h5": [
@@ -137,6 +137,10 @@
       "href": "https://netsoltech.com/contact-us"
     },
     {
+      "text": "Download",
+      "href": "https://netsoltech.com/insights/whitepapers/fuel-to-electric-the-new-finance-model-apac-lenders-need-for-ev-growth"
+    },
+    {
       "text": "Read more",
       "href": "https://netsoltech.com/blog/faster-deal-closures-with-transcend-retails-econtracting"
     },
@@ -167,10 +171,6 @@
     {
       "text": "Read more",
       "href": "https://netsoltech.com/blog/data-migration-in-asset-finance"
-    },
-    {
-      "text": "Watch now",
-      "href": "https://netsoltech.com/insights/podcasts/data-migration-in-asset-finance-podcast"
     }
   ],
   "images": [
@@ -811,6 +811,12 @@
       "height": ""
     },
     {
+      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Downloads/fuel to electric ebook-6a32519789f66.png",
+      "alt": "Fuel to electric: The new finance model APAC lenders need for EV growth",
+      "width": "",
+      "height": ""
+    },
+    {
       "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Articles/thumbnails/1781601663_6a31157fe1fa4.png",
       "alt": "From paper to signed: How Transcend Retail's eContracting closes deals faster",
       "width": "",
@@ -855,18 +861,6 @@
     {
       "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Articles/thumbnails/1777972965_69f9b6e581a70.jpeg",
       "alt": "Data migration in asset finance: Why success depends on early planning, governance, and the right delivery model",
-      "width": "",
-      "height": ""
-    },
-    {
-      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Podcasts/1777896517_69f88c4592369.png",
-      "alt": "Data Migration in Asset Finance: Strategies, Pitfalls & Real-World Insights",
-      "width": "",
-      "height": ""
-    },
-    {
-      "src": "https://netsoltech.com/_ipx/q_60/images/playButton.svg",
-      "alt": "Play",
       "width": "",
       "height": ""
     },
@@ -883,6 +877,12 @@
       "height": ""
     },
     {
+      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Downloads/fuel to electric ebook-6a32519789f66.png",
+      "alt": "Fuel to electric: The new finance model APAC lenders need for EV growth",
+      "width": "",
+      "height": ""
+    },
+    {
       "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Articles/thumbnails/1781601663_6a31157fe1fa4.png",
       "alt": "From paper to signed: How Transcend Retail's eContracting closes deals faster",
       "width": "",
@@ -929,22 +929,10 @@
       "alt": "Data migration in asset finance: Why success depends on early planning, governance, and the right delivery model",
       "width": "",
       "height": ""
-    },
-    {
-      "src": "https://cms.netsoltech.com/NetsolTechCMS/uploads/Podcasts/1777896517_69f88c4592369.png",
-      "alt": "Data Migration in Asset Finance: Strategies, Pitfalls & Real-World Insights",
-      "width": "",
-      "height": ""
-    },
-    {
-      "src": "https://netsoltech.com/_ipx/q_60/images/playButton.svg",
-      "alt": "Play",
-      "width": "",
-      "height": ""
     }
   ],
   "json_ld": [],
   "word_count": 351,
-  "image_count": 128,
+  "image_count": 126,
   "link_count": 15
 }
